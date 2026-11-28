@@ -64,7 +64,7 @@
   <project path="device" name="Device" groups="mobile" />
 
   <!-- ToolChain -->
-  <project path="toolchain" name="ToolChain" groups="desktop-dev">
+  <project path="toolchain" name="ToolChain" groups="desktop-dev" />
 
   <!-- SDK -->
   <project path="sdk" name="Sdk" groups="desktop-dev" />
