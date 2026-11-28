@@ -61,7 +61,7 @@
   <project path="patches" name="Patches" groups="ui,desktop-dev,mobile" />
 
   <!-- Firmware y paquetes por dispositivo -->
-  <project path="device" name="Device" groups="mobile" />
+  <project path="device" name="Device" groups="mobile,desktop-dev" />
 
   <!-- ToolChain -->
   <project path="toolchain" name="ToolChain" groups="desktop-dev" />
